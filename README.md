@@ -17,19 +17,19 @@
 ```console
 $ whoami
 
-nicolas — tech leader · cientista da computação
+nicolas | tech leader · cientista da computação
 
 Construo os sistemas que uma empresa usa por dentro: o portal que
 substitui a planilha, a API que faz dois sistemas que nunca se falaram
 conversarem, o painel que transforma dado bruto em decisão.
 
-Conduzo projeto de ponta a ponta — arquitetura, decisão técnica e
-time — e continuo escrevendo o código.
+Conduzo projeto de ponta a ponta (arquitetura, decisão técnica e
+time) e continuo escrevendo o código.
 
 Backend é onde moro. Frontend é onde entrego. Produto é como penso.
 ```
 
-> **[niguxnick.github.io](https://niguxnick.github.io)** — os sistemas como grafo
+> **[niguxnick.github.io](https://niguxnick.github.io)**: os sistemas como grafo
 > navegável, com terminal funcional.
 
 <br>
@@ -98,7 +98,7 @@ drwxr-xr-x  portais-internos/     Sistemas web que substituem processo manual
                                   prazo e rastro de auditoria.
 
 drwxr-xr-x  integracoes/          APIs e camadas de integração entre ERP,
-                                  service desk e sistemas próprios — para que
+                                  service desk e sistemas próprios, para que
                                   o dado seja digitado uma vez só.
 
 drwxr-xr-x  apps-mobile/          Aplicativos Flutter para quem trabalha fora
@@ -119,6 +119,9 @@ feat  reconhecimento facial e contagem em tempo real sobre câmeras
 feat  motor de aprovação de compras com alçada e SSO corporativo
 feat  inventário de TI e telecom com termo assinado eletronicamente
 feat  app Flutter para aprovação e operação em campo
+feat  agendamento de exames nas carretas de saúde da mulher, com confirmação por WhatsApp
+feat  totem de autoatendimento para clínica de saúde ocupacional
+feat  extensão que envia o faturamento hospitalar ao Ministério da Saúde
 perf  reescrita de consultas críticas sobre base corporativa
 ```
 
@@ -130,7 +133,7 @@ perf  reescrita de consultas críticas sobre base corporativa
 ▸ Arquitetura de sistemas distribuídos e mensageria
 ▸ Engenharia de contexto e automação com agentes de IA no fluxo de dev
 ▸ Performance de banco: plano de execução, índice e o custo real da query
-▸ Segurança de aplicação — OWASP na prática, não no slide
+▸ Segurança de aplicação: OWASP na prática, não no slide
 ```
 
 <br>
